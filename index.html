@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>För Mattiaz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: pink;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+    }
+    .heart {
+      font-size: 150px;
+      color: red;
+      cursor: pointer;
+      text-align: center;
+    }
+    .text {
+      font-size: 30px;
+      margin-top: -50px;
+      color: black;
+      font-family: sans-serif;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div onclick="changeText()">
+    <div class="heart">❤</div>
+    <div id="text" class="text">klicka på mig mattiaz</div>
+  </div>
+
+  <script>
+    function changeText() {
+      document.getElementById("text").textContent = "jag älskar dig";
+    }
+  </script>
+</body>
+</html>
